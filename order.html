@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Food on WhatsApp | DUDE RESTURENT Bareilly</title>
+    <meta
+      name="description"
+      content="Order food online from DUDE RESTURENT Bareilly on WhatsApp. Browse full menu like Zomato, filter dishes, add quantity, and place instant order."
+    />
+    <meta
+      name="keywords"
+      content="order food Bareilly, WhatsApp food order Bareilly, DUDE RESTURENT online order, Bareilly restaurant delivery"
+    />
+    <link rel="canonical" href="https://www.duderesturentbareilly.com/order.html" />
+    <link rel="stylesheet" href="order.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">DUDE RESTURENT</a>
+      <a class="back-link" href="index.html">Back to website</a>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Order Food by WhatsApp</h1>
+        <p>
+          Full dish list like food-delivery apps. Filter, select quantity, and send your order instantly on WhatsApp.
+        </p>
+      </section>
+
+      <section class="controls">
+        <input id="searchInput" type="search" placeholder="Search dish (e.g. biryani, paneer, pasta)" />
+        <div class="legend" aria-label="Dish labels legend">
+          <span class="badge badge--veg">Veg</span>
+          <span class="badge badge--nonveg">Non-veg</span>
+          <span class="badge badge--spicy">Spicy</span>
+          <span class="badge badge--chef">Chef Special</span>
+        </div>
+        <div class="filters" role="toolbar" aria-label="Dish category filters">
+          <button class="filter is-active" data-cat="all">All</button>
+          <button class="filter" data-cat="starters">Starters</button>
+          <button class="filter" data-cat="mains">Mains</button>
+          <button class="filter" data-cat="biryani">Biryani</button>
+          <button class="filter" data-cat="desserts">Desserts</button>
+          <button class="filter" data-cat="beverages">Beverages</button>
+        </div>
+      </section>
+
+      <section id="dishGrid" class="grid" aria-live="polite"></section>
+
+      <aside class="cart">
+        <div>
+          <h2>Your Order</h2>
+          <p id="cartCount">0 items</p>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer">
+          <div class="delivery-form">
+            <input id="custName" type="text" placeholder="Your name" />
+            <input id="custPhone" type="tel" placeholder="Phone number" />
+            <textarea id="custAddress" placeholder="Delivery address"></textarea>
+          </div>
+          <p>Total: <strong id="cartTotal">Rs 0</strong></p>
+          <button id="orderBtn" class="order-btn">Order on WhatsApp</button>
+        </div>
+      </aside>
+    </main>
+
+    <script src="order.js"></script>
+  </body>
+</html>
